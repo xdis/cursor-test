@@ -1,0 +1,205 @@
+{
+  "analysis_summary": "GitHub 上的 RAG 技术栈正从单一检索增强扩展到 GraphRAG、TensorRT 等多模态与硬件优化方案；小红书招聘显示企业端正在大规模引入多 Agent + RAG 的研发生态；B站教学内容涵盖从基础 RAG、LangChain 到 Agentic RAG 的实战课程；闲鱼则出现大量围绕知识图谱、RAG 评估与代做服务的供给，方便 CTO 快速采购课程、工具或项目外包。",
+  "top_items": [
+    {
+      "platform": "GitHub",
+      "title": "Arindam200/awesome-ai-apps",
+      "url": "https://github.com/Arindam200/awesome-ai-apps",
+      "summary": "每天更新的开源 AI 应用清单，涵盖 RAG、Agent、工作流等 300+ 项目，便于快速对标行业实现。",
+      "score": 9.5,
+      "reason": "信息密度高且保持活跃，适合作为技术雷达。",
+      "usage_scenario": "构建企业 RAG/Agent 路线图时，先用该列表筛选基线方案。",
+      "tags": ["GitHub", "RAG", "agents", "trend"]
+    },
+    {
+      "platform": "GitHub",
+      "title": "NVIDIA/ChatRTX",
+      "url": "https://github.com/NVIDIA/ChatRTX",
+      "summary": "基于 TensorRT-LLM 的 Windows 本地 RAG 参考实现，提供检索管线、GPU 优化与 UI。",
+      "score": 9.1,
+      "reason": "官方示例展示了 GPU 上部署 RAG 的最佳实践。",
+      "usage_scenario": "需要在 RTX 工作站上落地离线问答助手时直接复用。",
+      "tags": ["TensorRT", "GPU", "Windows", "参考实现"]
+    },
+    {
+      "platform": "GitHub",
+      "title": "microsoft/kernel-memory",
+      "url": "https://github.com/microsoft/kernel-memory",
+      "summary": "微软开源的长时记忆与检索框架，支持多源数据接入、RAG 流程编排与 C# SDK。",
+      "score": 8.9,
+      "reason": "结合 Prompt Flow/Teams 的企业记忆方案，文档齐全。",
+      "usage_scenario": "在 .NET 体系内构建具备上下文记忆的 Copilot。",
+      "tags": ["memory", "C#", "RAG", "微软"]
+    },
+    {
+      "platform": "GitHub",
+      "title": "DEEP-PolyU/Awesome-GraphRAG",
+      "url": "https://github.com/DEEP-PolyU/Awesome-GraphRAG",
+      "summary": "GraphRAG 相关论文、基准与开源实现的精选列表，包含 LightRAG、G-RAG 等前沿方案。",
+      "score": 8.7,
+      "reason": "系统性整理图谱增强方案，便于 CTO 评估下一代 RAG。",
+      "usage_scenario": "研究知识图谱 + RAG 融合策略、制定 PoC 计划。",
+      "tags": ["GraphRAG", "survey", "benchmark"]
+    },
+    {
+      "platform": "GitHub",
+      "title": "Andrew-Jang/RAGHub",
+      "url": "https://github.com/Andrew-Jang/RAGHub",
+      "summary": "社区驱动的 RAG 框架与最佳实践汇总，包含 LlamaIndex、LangChain、自适应 RAG 等模块。",
+      "score": 8.5,
+      "reason": "帮助团队对比不同 RAG 组件与工具。",
+      "usage_scenario": "做方案选型或培训新人时，作为对照表与 demo 源。",
+      "tags": ["社区", "RAG", "对比", "LangChain"]
+    },
+    {
+      "platform": "小红书",
+      "title": "AI Coding 平台工程师 (职位 16092)",
+      "url": "https://job.xiaohongshu.com/social/position/16092",
+      "summary": "负责多 Agent 协同、Plan&Execute、ReAct 方案，并结合 RAG、MCP、UI 还原对抗来提升前端交付效率。",
+      "score": 8.0,
+      "reason": "体现终端业务对 RAG+Agen 的落地需求与能力模型。",
+      "usage_scenario": "作为 CTO 评估人才画像和组织能力建设的参考。",
+      "tags": ["招聘", "多Agent", "前端智能化"]
+    },
+    {
+      "platform": "小红书",
+      "title": "Agentic RAG 向量检索研究实习 (职位 15674)",
+      "url": "https://job.xiaohongshu.com/campus/position/15674",
+      "summary": "围绕千亿级多模态数据的高维检索、Agentic RAG 策略与 KV 缓存优化开展研究。",
+      "score": 8.2,
+      "reason": "说明企业级 RAG 已进入检索架构与成本优化阶段。",
+      "usage_scenario": "规划内部检索平台迭代、需要学术合作时可参考。",
+      "tags": ["向量检索", "Agentic RAG", "多模态"]
+    },
+    {
+      "platform": "小红书",
+      "title": "AI 应用产品经理实习 (职位 17465)",
+      "url": "https://job.xiaohongshu.com/campus/position/17465",
+      "summary": "加入 AI 平台架构组，负责 LLM、Agent、RAG、AIGC 产品设计与跨部门推进。",
+      "score": 7.9,
+      "reason": "反映产品线已需要懂 RAG 的跨职能角色。",
+      "usage_scenario": "评估自家团队是否需要类似岗位统筹 RAG 产品化。",
+      "tags": ["产品", "RAG", "AIGC"]
+    },
+    {
+      "platform": "小红书",
+      "title": "生成式搜索算法工程师 (职位 10786)",
+      "url": "https://job.xiaohongshu.com/social/position/10786",
+      "summary": "负责 Query 理解、召回、多模态内容、RAG 与 Agent 技术，打造下一代生成式搜索。",
+      "score": 8.1,
+      "reason": "明确将 RAG 作为搜索主干，适合对标搜索业务演进。",
+      "usage_scenario": "制定生成式搜索路线、评估基础设施差距。",
+      "tags": ["生成式搜索", "RAG", "多模态"]
+    },
+    {
+      "platform": "小红书",
+      "title": "商业内容安全 AI 平台实习 (职位 16864)",
+      "url": "https://job.xiaohongshu.com/campus/position/16864",
+      "summary": "利用 LLM、多 Agent 与 RAG 构建广告审核违规样本生成系统，改进 SFT/RFT 数据。",
+      "score": 7.7,
+      "reason": "展示 RAG 在内容安全与数据生成场景的价值。",
+      "usage_scenario": "参考其样本生成与审核流程，规划自家治理平台。",
+      "tags": ["内容安全", "RAG", "数据生成"]
+    },
+    {
+      "platform": "B站",
+      "title": "BV1moUJBdEwu｜大模型RAG企业项目实战",
+      "url": "https://www.bilibili.com/video/BV1moUJBdEwu",
+      "summary": "16 分钟项目概览，覆盖 RAG 技术原理、RAGAs 评估、embedding 选型及部署示例，并附学习资料包。",
+      "score": 8.6,
+      "reason": "短时间内串起从原理到评估的关键节点。",
+      "usage_scenario": "培训新成员、对齐 RAG 评估指标。",
+      "tags": ["教程", "RAGAs", "embedding"]
+    },
+    {
+      "platform": "B站",
+      "title": "BV1hccSeJEUD｜企业级 RAG 全流程 54 节课",
+      "url": "https://www.bilibili.com/video/BV1hccSeJEUD",
+      "summary": "长篇课程分解 RAG 工作原理、模型局限、检索增强生成等 54 小节，强调企业落地。",
+      "score": 8.4,
+      "reason": "体系化课程适合构建内部学习路径。",
+      "usage_scenario": "制定团队学习计划或复盘落地经验。",
+      "tags": ["企业实践", "长课", "检索增强"]
+    },
+    {
+      "platform": "B站",
+      "title": "BV1cFugziEAy｜从0手写RAG Pipeline",
+      "url": "https://www.bilibili.com/video/BV1cFugziEAy",
+      "summary": "38 集教程示范如何不用框架手写 Base RAG、GraphRAG、RAGFlow 及 Python 代码架构。",
+      "score": 8.3,
+      "reason": "帮助工程师理解底层调用链，避免只会用框架。",
+      "usage_scenario": "做性能调优或安全审计前，熟悉底层实现。",
+      "tags": ["手写RAG", "GraphRAG", "Python"]
+    },
+    {
+      "platform": "B站",
+      "title": "BV1rgLczbEeU｜RAG 项目从零到实战",
+      "url": "https://www.bilibili.com/video/BV1rgLczbEeU",
+      "summary": "26 条视频覆盖 RAG 概念、流程、系统搭建（含上下两部分），强调知识库构建细节。",
+      "score": 8.1,
+      "reason": "细化数据准备、向量库搭建，适合新人练手。",
+      "usage_scenario": "搭建内部知识库问答 PoC。",
+      "tags": ["知识库", "流程讲解", "入门"]
+    },
+    {
+      "platform": "B站",
+      "title": "BV1Dp9qYcEzp｜精华12集 RAG 原理+代码",
+      "url": "https://www.bilibili.com/video/BV1Dp9qYcEzp",
+      "summary": "精选 12 集浓缩课程，提供原理讲解、代码解析与资料包，附 RAGFlow/GraphRAG 案例。",
+      "score": 8.0,
+      "reason": "高密度概览，适合管理层/架构师快速吸收。",
+      "usage_scenario": "快速对齐团队对 RAG 技术栈的共同认知。",
+      "tags": ["精华课", "代码示例", "GraphRAG"]
+    },
+    {
+      "platform": "闲鱼",
+      "title": "RAG/Agent 行业落地课程包",
+      "url": "https://www.goofish.com/item?id=897669549664&categoryId=201459411",
+      "summary": "47 节视频课程涵盖模块化 RAG、LightRAG、GraphRAG、LangGraph 多 Agent、Autogen、CrewAI、RAGAS 评估等内容，售价 ¥1.58。",
+      "score": 8.3,
+      "reason": "超低成本即可获取完整课程+示例代码列表。",
+      "usage_scenario": "为新团队采购自学材料或建立知识库。",
+      "tags": ["课程", "LightRAG", "LangGraph", "RAGAs"]
+    },
+    {
+      "platform": "闲鱼",
+      "title": "数据治理制度与知识库模板合集",
+      "url": "https://www.goofish.com/item?id=987115875410&categoryId=0",
+      "summary": "提供数据治理、数据安全、质量、主数据管理等 PDF/PPT 文档，强调适合构建企业知识库与流程规范。",
+      "score": 7.8,
+      "reason": "完善 RAG 所需的源数据治理规范与制度。",
+      "usage_scenario": "在搭建企业知识库前统一治理模板与术语。",
+      "tags": ["数据治理", "规范模板", "知识库"]
+    },
+    {
+      "platform": "闲鱼",
+      "title": "GraphRAG 知识图谱代做服务",
+      "url": "https://www.goofish.com/item?id=927755100846&categoryId=201453616",
+      "summary": "提供 Graphrag 本地部署、Neo4j 写入、Excel 可视化等服务，承诺 1-5 天交付并生成可视化效果图。",
+      "score": 8.0,
+      "reason": "可快速外包 Graphrag 图谱构建，避免自行踩坑。",
+      "usage_scenario": "需要在短期内完成图谱增强问答 PoC 或交付。",
+      "tags": ["GraphRAG", "Neo4j", "外包"]
+    },
+    {
+      "platform": "闲鱼",
+      "title": "GraphRAG 问答系统私有化实施",
+      "url": "https://www.goofish.com/item?id=963789842219&categoryId=0",
+      "summary": "定制 GraphRAG + 本地知识库的问答系统，可按需选择 LLM 与嵌入模型，并提供基础维护。",
+      "score": 8.1,
+      "reason": "面向中小团队的交钥匙 GraphRAG 方案。",
+      "usage_scenario": "有私有化需求但缺少内部工程资源时采购。",
+      "tags": ["私有化", "知识库", "服务"]
+    },
+    {
+      "platform": "闲鱼",
+      "title": "RAG 智能体开发与辅导",
+      "url": "https://www.goofish.com/item?id=995464982008&categoryId=0",
+      "summary": "提供基础、进阶、模块化、多模态到创新型 RAG/Agent 的代做与辅导，涵盖流程设计、算法优化与落地方案，工期 10-15 天。",
+      "score": 8.2,
+      "reason": "适合 CTO 快速引入外部专家完成定制需求。",
+      "usage_scenario": "需要短期内交付新 Agent 功能或指导内部团队。",
+      "tags": ["外包", "多模态", "Agent"]
+    }
+  ]
+}
